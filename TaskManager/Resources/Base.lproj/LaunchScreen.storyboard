@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="launch-controller">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="launch-scene">
+            <objects>
+                <viewController id="launch-controller" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="launch-root">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="launch-heading">
+                                <rect key="frame" x="110" y="141" width="173" height="52"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="TaskListMark" translatesAutoresizingMaskIntoConstraints="NO" id="launch-mark">
+                                        <rect key="frame" x="0.0" y="5" width="42" height="42"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="ПЛАНИРУЙ ПРОЩЕ" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="launch-eyebrow">
+                                        <rect key="frame" x="54" y="3" width="119" height="11"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="9"/>
+                                        <color key="textColor" red="0.255" green="0.47499999999999998" blue="0.35699999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Мои задачи" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="launch-title">
+                                        <rect key="frame" x="54" y="17" width="119" height="25.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="21"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="launch-eyebrow" firstAttribute="leading" secondItem="launch-mark" secondAttribute="trailing" constant="12" id="heading-eyebrow-leading"/>
+                                    <constraint firstItem="launch-eyebrow" firstAttribute="top" secondItem="launch-heading" secondAttribute="top" constant="3" id="heading-eyebrow-top"/>
+                                    <constraint firstItem="launch-eyebrow" firstAttribute="trailing" secondItem="launch-heading" secondAttribute="trailing" id="heading-eyebrow-trailing"/>
+                                    <constraint firstAttribute="height" constant="52" id="heading-height"/>
+                                    <constraint firstItem="launch-mark" firstAttribute="centerY" secondItem="launch-heading" secondAttribute="centerY" id="heading-mark-center"/>
+                                    <constraint firstItem="launch-mark" firstAttribute="height" constant="42" id="heading-mark-height"/>
+                                    <constraint firstItem="launch-mark" firstAttribute="leading" secondItem="launch-heading" secondAttribute="leading" id="heading-mark-leading"/>
+                                    <constraint firstItem="launch-mark" firstAttribute="width" constant="42" id="heading-mark-width"/>
+                                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="launch-title" secondAttribute="bottom" id="heading-title-bottom"/>
+                                    <constraint firstItem="launch-title" firstAttribute="leading" secondItem="launch-eyebrow" secondAttribute="leading" id="heading-title-leading"/>
+                                    <constraint firstItem="launch-title" firstAttribute="top" secondItem="launch-eyebrow" secondAttribute="bottom" constant="3" id="heading-title-top"/>
+                                    <constraint firstItem="launch-title" firstAttribute="trailing" secondItem="launch-heading" secondAttribute="trailing" id="heading-title-trailing"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" image="TaskListLaunchIllustration" translatesAutoresizingMaskIntoConstraints="NO" id="launch-list-card">
+                                <rect key="frame" x="46.666666666666657" y="221" width="300" height="150"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" secondItem="launch-list-card" secondAttribute="width" multiplier="0.5" id="launch-card-aspect"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Важное всегда под рукой." textAlignment="natural" lineBreakMode="wordWrap" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="launch-caption">
+                                <rect key="frame" x="24" y="398" width="345" height="58"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="22"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="●  Начнём с главного" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="launch-footer">
+                                <rect key="frame" x="131.66666666666669" y="776" width="129.66666666666669" height="18"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="launch-safe-area"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="launch-caption" firstAttribute="height" constant="58" id="launch-caption-height"/>
+                            <constraint firstItem="launch-caption" firstAttribute="leading" secondItem="launch-safe-area" secondAttribute="leading" constant="24" id="launch-caption-leading"/>
+                            <constraint firstItem="launch-caption" firstAttribute="top" secondItem="launch-list-card" secondAttribute="bottom" constant="27" id="launch-caption-top"/>
+                            <constraint firstItem="launch-caption" firstAttribute="trailing" secondItem="launch-safe-area" secondAttribute="trailing" constant="-24" id="launch-caption-trailing"/>
+                            <constraint firstItem="launch-list-card" firstAttribute="centerX" secondItem="launch-safe-area" secondAttribute="centerX" id="launch-card-center"/>
+                            <constraint firstItem="launch-list-card" firstAttribute="width" relation="lessThanOrEqual" constant="300" id="launch-card-max-width"/>
+                            <constraint firstItem="launch-list-card" firstAttribute="width" secondItem="launch-safe-area" secondAttribute="width" priority="999" constant="-48" id="launch-card-responsive-width"/>
+                            <constraint firstItem="launch-list-card" firstAttribute="top" secondItem="launch-heading" secondAttribute="bottom" constant="28" id="launch-card-top"/>
+                            <constraint firstItem="launch-footer" firstAttribute="bottom" secondItem="launch-safe-area" secondAttribute="bottom" constant="-24" id="launch-footer-bottom"/>
+                            <constraint firstItem="launch-footer" firstAttribute="centerX" secondItem="launch-safe-area" secondAttribute="centerX" id="launch-footer-center"/>
+                            <constraint firstItem="launch-footer" firstAttribute="height" constant="18" id="launch-footer-height"/>
+                            <constraint firstItem="launch-heading" firstAttribute="centerX" secondItem="launch-safe-area" secondAttribute="centerX" id="launch-heading-center"/>
+                            <constraint firstItem="launch-heading" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="launch-safe-area" secondAttribute="leading" constant="24" id="launch-heading-leading-min"/>
+                            <constraint firstItem="launch-heading" firstAttribute="top" secondItem="launch-safe-area" secondAttribute="top" constant="82" id="launch-heading-top"/>
+                            <constraint firstItem="launch-heading" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="launch-safe-area" secondAttribute="trailing" constant="-24" id="launch-heading-trailing-max"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="launch-first-responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139" y="131"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="TaskListLaunchIllustration" width="600" height="300"/>
+        <image name="TaskListMark" width="128" height="128"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

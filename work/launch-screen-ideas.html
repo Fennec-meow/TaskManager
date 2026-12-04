@@ -1,0 +1,225 @@
+<div id="launch-screen-ideas" class="viz-carousel viz-dotted-background" aria-label="Идеи лаунч-скрина" data-previous-label="Назад" data-next-label="Дальше">
+  <section data-variant="Тихий старт" aria-label="Тихий старт">
+    <div class="launch-stage launch-stage--center">
+      <div class="launch-phone launch-phone--light">
+        <div class="launch-screen launch-screen--airy">
+          <div class="launch-status"><span>9:41</span><span class="launch-status-mark" aria-hidden="true">● ● ▰</span></div>
+          <div class="launch-center">
+            <div class="launch-logo launch-logo--green"><i data-lucide="check" aria-hidden="true"></i></div>
+            <h2>Мои задачи</h2>
+            <p>Порядок в делах.<br>Спокойствие в голове.</p>
+          </div>
+          <div class="launch-bottom-note"><span class="launch-dot"></span><span>Ваш день — по плану</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-variant="Список" aria-label="Список">
+    <div class="launch-stage launch-stage--list">
+      <div class="launch-phone launch-phone--light">
+        <div class="launch-screen launch-screen--list">
+          <div class="launch-status"><span>9:41</span><span class="launch-status-mark" aria-hidden="true">● ● ▰</span></div>
+          <div class="launch-list-heading">
+            <div class="launch-mini-logo"><i data-lucide="check" aria-hidden="true"></i></div>
+            <div><span class="launch-eyebrow">ПЛАНИРУЙ ПРОЩЕ</span><h2>Мои задачи</h2></div>
+          </div>
+          <div class="launch-sample-list" aria-label="Пример списка задач">
+            <div class="launch-sample-task"><span class="launch-check launch-check--done"><i data-lucide="check" aria-hidden="true"></i></span><span class="launch-line launch-line--long"></span></div>
+            <div class="launch-sample-task"><span class="launch-check launch-check--blue"></span><span class="launch-line launch-line--medium"></span></div>
+            <div class="launch-sample-task"><span class="launch-check launch-check--soft"></span><span class="launch-line launch-line--short"></span></div>
+          </div>
+          <p class="launch-list-caption">Важное всегда<br>под рукой.</p>
+          <div class="launch-bottom-note"><span class="launch-dot"></span><span>Начнём с главного</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-variant="Фокус" aria-label="Фокус" hidden>
+    <div class="launch-stage launch-stage--center">
+      <div class="launch-phone launch-phone--dark">
+        <div class="launch-screen launch-screen--focus">
+          <div class="launch-status"><span>9:41</span><span class="launch-status-mark" aria-hidden="true">● ● ▰</span></div>
+          <div class="launch-focus-orbit" aria-hidden="true"><div class="launch-focus-core"><i data-lucide="check" aria-hidden="true"></i></div></div>
+          <div class="launch-focus-copy">
+            <span class="launch-eyebrow">ОДНА ЗАДАЧА ЗА РАЗ</span>
+            <h2>Мои задачи</h2>
+            <p>Освободи место<br>для важного.</p>
+          </div>
+          <div class="launch-bottom-note"><span class="launch-dot"></span><span>В своём темпе</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    #launch-screen-ideas {
+      color-scheme: light dark;
+      --ls-green: light-dark(#41795b, #72a184);
+      --ls-green-soft: light-dark(#e5efe8, #263c30);
+      --ls-blue: light-dark(#597497, #8faac8);
+      --ls-screen: light-dark(#f4f6f4, #252b27);
+      --ls-paper: light-dark(#ffffff, #303732);
+      --ls-ink: light-dark(#202923, #f1f4f1);
+      --ls-muted: light-dark(#77827b, #a4afa7);
+      --ls-line: light-dark(#e6ebe7, #424a44);
+      --ls-dark: light-dark(#1d3528, #111a14);
+      --ls-dark-ink: #f3f6f3;
+      --ls-dark-muted: #b7c8bb;
+    }
+    #launch-screen-ideas .launch-stage {
+      min-height: 630px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 12px 58px;
+    }
+    #launch-screen-ideas .launch-phone {
+      width: min(300px, calc(100vw - 54px));
+      aspect-ratio: 0.526;
+      padding: 7px;
+      border: 1px solid light-dark(#ccd3cd, #4a544c);
+      border-radius: 43px;
+      background: light-dark(#27332b, #101411);
+      box-shadow: 0 24px 60px light-dark(#18251d24, #00000066);
+    }
+    #launch-screen-ideas .launch-screen {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+      border-radius: 36px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ls-ink);
+    }
+    #launch-screen-ideas .launch-screen--airy { background: var(--ls-screen); }
+    #launch-screen-ideas .launch-screen--list { background: light-dark(#edf3ee, #202a23); }
+    #launch-screen-ideas .launch-screen--focus { background: radial-gradient(ellipse at 50% 42%, #335640 0%, var(--ls-dark) 58%); color: var(--ls-dark-ink); }
+    #launch-screen-ideas .launch-status {
+      position: absolute;
+      top: 17px;
+      left: 22px;
+      right: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: var(--ls-ink);
+    }
+    #launch-screen-ideas .launch-screen--focus .launch-status { color: var(--ls-dark-ink); }
+    #launch-screen-ideas .launch-status-mark { font-size: 8px; letter-spacing: 2px; }
+    #launch-screen-ideas .launch-center {
+      position: absolute;
+      inset: 20% 18px 19%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    #launch-screen-ideas .launch-logo {
+      width: 70px;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      border-radius: 22px;
+      margin-bottom: 22px;
+    }
+    #launch-screen-ideas .launch-logo--green { color: #fff; background: var(--ls-green); box-shadow: 0 12px 28px light-dark(#41795b35, #00000045); }
+    #launch-screen-ideas .launch-logo i { width: 32px; height: 32px; }
+    #launch-screen-ideas h2 { margin: 0; color: inherit; font-size: 24px; line-height: 1.15; font-weight: 600; letter-spacing: -0.035em; }
+    #launch-screen-ideas p { margin: 11px 0 0; color: var(--ls-muted); font-size: 14px; line-height: 1.5; font-weight: 400; }
+    #launch-screen-ideas .launch-bottom-note {
+      position: absolute;
+      bottom: 28px;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--ls-muted);
+      font-size: 11px;
+      letter-spacing: 0.01em;
+    }
+    #launch-screen-ideas .launch-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ls-green); }
+    #launch-screen-ideas .launch-list-heading {
+      position: absolute;
+      top: 23%;
+      left: 25px;
+      right: 25px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    #launch-screen-ideas .launch-mini-logo {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: white;
+      background: var(--ls-green);
+    }
+    #launch-screen-ideas .launch-mini-logo i { width: 22px; height: 22px; }
+    #launch-screen-ideas .launch-eyebrow { display: block; margin-bottom: 5px; color: var(--ls-green); font-size: 9px; font-weight: 500; letter-spacing: 0.12em; }
+    #launch-screen-ideas .launch-list-heading h2 { font-size: 20px; }
+    #launch-screen-ideas .launch-sample-list {
+      position: absolute;
+      top: 40%;
+      left: 25px;
+      right: 25px;
+      padding: 9px 14px;
+      border: 1px solid var(--ls-line);
+      border-radius: 16px;
+      background: var(--ls-paper);
+      box-shadow: 0 14px 28px light-dark(#2b3b3010, #00000025);
+    }
+    #launch-screen-ideas .launch-sample-task { height: 48px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--ls-line); }
+    #launch-screen-ideas .launch-sample-task:last-child { border-bottom: 0; }
+    #launch-screen-ideas .launch-check { width: 17px; height: 17px; flex: 0 0 auto; border: 1.5px solid var(--ls-line); border-radius: 6px; }
+    #launch-screen-ideas .launch-check--done { display: grid; place-items: center; border-color: var(--ls-green); color: #fff; background: var(--ls-green); }
+    #launch-screen-ideas .launch-check--done i { width: 12px; height: 12px; }
+    #launch-screen-ideas .launch-check--blue { border-color: var(--ls-blue); }
+    #launch-screen-ideas .launch-line { height: 7px; border-radius: 9px; background: var(--ls-line); }
+    #launch-screen-ideas .launch-line--long { width: 72%; }
+    #launch-screen-ideas .launch-line--medium { width: 58%; }
+    #launch-screen-ideas .launch-line--short { width: 43%; }
+    #launch-screen-ideas .launch-list-caption { position: absolute; top: 66%; left: 25px; margin: 0; color: var(--ls-ink); font-size: 21px; line-height: 1.3; font-weight: 500; letter-spacing: -0.025em; }
+    #launch-screen-ideas .launch-focus-orbit {
+      position: absolute;
+      width: 176px;
+      height: 176px;
+      top: 23%;
+      left: 50%;
+      transform: translateX(-50%);
+      display: grid;
+      place-items: center;
+      border: 1px solid #9cc0a24d;
+      border-radius: 50%;
+      box-shadow: 0 0 0 18px #9cc0a20b, 0 0 0 38px #9cc0a208;
+    }
+    #launch-screen-ideas .launch-focus-core {
+      width: 92px;
+      height: 92px;
+      display: grid;
+      place-items: center;
+      border-radius: 30px;
+      color: #fff;
+      background: #527d5e;
+      box-shadow: 0 12px 36px #07120b66;
+    }
+    #launch-screen-ideas .launch-focus-core i { width: 40px; height: 40px; }
+    #launch-screen-ideas .launch-focus-copy { position: absolute; top: 60%; left: 20px; right: 20px; text-align: center; }
+    #launch-screen-ideas .launch-focus-copy .launch-eyebrow { margin-bottom: 10px; color: #b0ceb6; }
+    #launch-screen-ideas .launch-focus-copy p { color: var(--ls-dark-muted); }
+    @media (max-width: 420px) {
+      #launch-screen-ideas .launch-stage { min-height: 590px; }
+      #launch-screen-ideas .launch-phone { width: min(280px, calc(100vw - 48px)); }
+    }
+  </style>
+</div>

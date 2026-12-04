@@ -1,7 +1,7 @@
 {
   "images" : [
     {
-      "filename" : "launch-list-card.svg",
+      "filename" : "task-list-launch-illustration.svg",
       "idiom" : "universal"
     },
     {
@@ -11,7 +11,7 @@
           "value" : "dark"
         }
       ],
-      "filename" : "launch-list-card-dark.svg",
+      "filename" : "task-list-launch-illustration-dark.svg",
       "idiom" : "universal"
     }
   ],
